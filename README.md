@@ -1,47 +1,56 @@
-# optimus-tendon-hand
-Prior art disclosure for tendon‑driven robotic hand mechanism
+# Tendon‑Driven Lever‑Optimized Robotic Hand Mechanism  
+### Prior Art Disclosure by Arjan Arriu
 
+## Overview
+This repository documents a biomechanically inspired tendon‑driven mechanism for robotic hands.  
+The concept increases mechanical advantage and grip force by routing a single tendon through the finger to the fingertip and back through guided channels toward the forearm.  
+Actuators are located in the under‑arm region and a switching mechanism selects which tendon is engaged.
 
-Prior Art Disclosure – Tendon‑Driven Lever‑Optimized Robotic Hand Mechanism
-Author: Arjan
-Date of Publication: 17-05-2026
-Subject: Biomechanically inspired tendon‑driven mechanism for robotic hands (e.g., Tesla Optimus)
+This publication serves as a **prior‑art disclosure**, establishing the concept publicly as of the publication date.
 
-Abstract
-This document describes a tendon‑driven robotic hand mechanism that increases mechanical advantage and grip force by routing a single tendon through the finger to the fingertip and back through guided channels toward the “elbow” region. The system uses under‑arm actuators combined with a switching mechanism that selects which tendon is engaged. This architecture enables higher force output, reduced hand complexity, and a lighter overall structure.
+---
 
-Technical Description
-The concept relocates actuators from the hand to the forearm. Instead of placing motors inside the fingers, the system uses:
-Under‑arm actuators
+## Concept Summary
+Modern robotic hands often lose force due to short lever arms and inefficient tendon routing.  
+This design addresses that limitation by extending the tendon path and optimizing the routing geometry.
 
-A tendon‑switching mechanism (mechanical or electromechanical)
+### Key elements:
+- **Under‑arm actuators** instead of finger‑mounted motors  
+- **Tendon‑switching mechanism** (mechanical or electromechanical)  
+- **Continuous tendon path** running through the finger to the tip  
+- **Guided routing channels** that redirect the tendon back toward the forearm  
+- **Longer effective lever arm**, increasing mechanical advantage and fingertip force  
 
-A continuous tendon that runs through the finger to the tip
+The mechanism is inspired by primate biomechanics, where long tendon paths enable high strength with minimal distal mass.
 
-Guided routing channels that redirect the tendon back toward the forearm
+---
 
-A longer effective lever arm, increasing mechanical advantage
+## Advantages
+- Higher grip force due to extended lever arm  
+- Reduced weight in the hand  
+- Lower mechanical complexity inside the fingers  
+- Scalable for mass production  
+- Compatible with humanoid robots requiring human‑like dexterity  
+- Potentially lower cost due to fewer actuators in the hand  
 
-By extending the tendon path and optimizing the routing geometry, the system produces greater fingertip force without requiring additional actuators or bulky finger‑mounted motors.
+---
 
-The mechanism is inspired by primate biomechanics, where long tendon paths and lever‑based routing enable high strength with minimal muscle mass in the extremities.
+## Intended Applications
+- Humanoid robots (e.g., Tesla Optimus)  
+- Industrial robotic hands  
+- Prosthetic devices  
+- Any system requiring high force, low weight, and scalable mechanical simplicity  
 
-Advantages
-Increased grip force due to extended lever arm
+---
 
-Reduced weight in the hand by relocating actuators
+## Purpose of Publication
+This repository establishes a **public timestamp** for the concept.  
+It prevents others from patenting the same idea as a novel invention and documents the original authorship.
 
-Lower mechanical complexity inside the fingers
+---
 
-Scalable for mass production
-
-Compatible with humanoid robots requiring human‑like dexterity
-
-Potentially lower cost due to fewer actuators in the hand
-
-Intended Application
-This mechanism is suitable for humanoid robots such as Tesla Optimus, industrial robotic hands, prosthetics, and other systems requiring high force, low weight, and scalable mechanical simplicity.
-
-Purpose of Disclosure
-This publication serves as a prior‑art disclosure, establishing the concept publicly as of the publication date.
-It prevents others from patenting the same idea as a novel invention and documents the original authorship of the concept.
+## Future Additions
+- Diagrams and sketches  
+- Mechanical simulations  
+- Prototype concepts  
+- Updated routing variations  
